@@ -74,10 +74,10 @@ the page, and the first item is the one shown on the Home page.
   lang: he                 # only when the title is not in English
   subtitle: What it means in English
   meta: In Hebrew · since 2020
-  link: https://...        # or a path on this site, e.g. /blog/2018/01/22/nature-jobs.html
-  link_text: Listen on Spotify
   body: |
     A sentence or two. Leave a blank line between paragraphs.
+  links:                   # one or more; a url may also be a path on this site,
+    - { text: Listen on Spotify, url: "https://..." }   # e.g. /blog/2018/01/22/nature-jobs.html
 ```
 
 ### Edit research text

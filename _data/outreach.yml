@@ -1,24 +1,23 @@
-# Public-facing work: the podcast, films, and pieces written for a wider audience.
-# The Outreach page is built from this file, in the order below.
+# Public-facing work: the podcast, videos, press coverage and pieces written for a
+# wider audience. The Outreach page is built from this file, in the order below, and
+# the first item is the one shown on the Home page.
 #
 #   title:      the item's name, shown as the heading
 #   lang:       language code when the title is not in English, e.g. he
 #               (the page then marks it so screen readers read it correctly
 #                and right-to-left text runs the right way)
 #   subtitle:   English meaning of a non-English title
-#   kind:       short label above the title, e.g. Podcast, Film, Essay
+#   kind:       short label above the title, e.g. Podcast, Video, Press, Essay
 #   meta:       one short line, e.g. "In Hebrew · since 2020"
 #   body:       a sentence or two (Markdown; blank line between paragraphs)
-#   link:       full URL for somewhere else, or a path like /blog/... on this site
-#   link_text:  the wording of the link
+#   links:      one or more places to go. Each has text and url. A url may be a full
+#               address or a path on this site, e.g. /blog/2018/01/22/nature-jobs.html
 
 - kind: Podcast
   title: ביולוגיה ללא-ביולוגים
   lang: he
   subtitle: Biology for Non-Biologists
   meta: In Hebrew · new episodes since 2020
-  link: https://open.spotify.com/show/4zurWhmYuEWdzaFVtNxt4J
-  link_text: Listen on Spotify
   body: |
     A podcast in Hebrew for everyone, including people who are not biologists. In each
     episode we interview a scientist about their research and about the path their
@@ -26,30 +25,54 @@
 
     It accompanies the Biology for Non-Biologists course at Ben-Gurion University of the
     Negev, presented with Dr. Debbie Toiber.
+  links:
+    - { text: Listen on Spotify, url: "https://open.spotify.com/show/4zurWhmYuEWdzaFVtNxt4J", lang: he }
+
+- kind: Video
+  title: מה זה סרטן?
+  lang: he
+  subtitle: What is cancer?
+  meta: In Hebrew · Israel Cancer Association
+  body: |
+    A short explainer made for the Israel Cancer Association, setting out in plain
+    language what cancer is and how it is treated.
+  links:
+    - { text: Watch on YouTube, url: "https://www.youtube.com/watch?v=IzpO4OOQX9Q", lang: he }
+
+- kind: Press
+  title: Starving cancer
+  meta: Ynet · May 2024
+  body: |
+    Coverage of our work on how cancer cells stay alive when the glucose around them
+    runs out, and why that points to a weak point worth targeting. Published in
+    *Nature Communications* with Gabriel Leprivier's group in Düsseldorf.
+  links:
+    - { text: Read in Hebrew, url: "https://www.ynet.co.il/health/article/bkotpsgqa", lang: he }
+    - { text: Read in English, url: "https://www.ynetnews.com/health_science/article/ry0mufw7c", lang: en }
 
 - kind: Film
   title: Building a scientific community
   meta: Short film · in English
-  link: https://youtu.be/n8S13FQ8g0o
-  link_text: Watch the film
   body: |
     The story of how a group of young group leaders built a conference, and a community,
     of their own.
+  links:
+    - { text: Watch the film, url: "https://youtu.be/n8S13FQ8g0o" }
 
 - kind: Essay
   title: Building a Scientific Community – DIY for Young PIs
   meta: Naturejobs blog · 2018
-  link: /blog/2018/01/22/nature-jobs.html
-  link_text: Read the post
   body: |
     What we did to build that community, and what we learned, written for other
     researchers starting their own labs.
+  links:
+    - { text: Read the post, url: /blog/2018/01/22/nature-jobs.html }
 
 - kind: Essay
   title: Nomad scientists and the ones left behind
   meta: eLife · 2017
-  link: /blog/2017/07/11/nomad-scientists.html
-  link_text: Read the post
   body: |
     On why researchers who cannot spend years abroad should not be penalised for it, and
     what that costs the diversity of the scientific workforce.
+  links:
+    - { text: Read the post, url: /blog/2017/07/11/nomad-scientists.html }
