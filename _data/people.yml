@@ -57,7 +57,7 @@
   status: current
   years: 2026–
   email:         # TODO: email
-  photo:
+  photo: team/bar-biton.jpg
 
 # ---------- Alumni ----------
 # TODO: verify spellings, years and current positions (blank `now:` fields).
