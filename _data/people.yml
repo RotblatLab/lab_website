@@ -29,28 +29,28 @@
   status: current
   years:
   email: kaluski@post.bgu.ac.il
-  photo:
+  photo: team/shai-kaluski.jpg
 
 - name: Bar Edri
   role: MD/PhD candidate
   status: current
   years: 2023–
   email: edriba@post.bgu.ac.il
-  photo:
+  photo: team/bar-edri.jpg
 
 - name: Dan Lustiger
   role: PhD candidate
   status: current
   years: 2025–
   email: danlus@post.bgu.ac.il
-  photo:
+  photo: team/dan-lustiger.jpg
 
 - name: Satwata Majumder
   role: PhD candidate
   status: current
   years: 2025–
   email:         # TODO: email
-  photo:
+  photo: team/satwata-majumder.jpg
 
 - name: Bar Biton
   role: MSc student
