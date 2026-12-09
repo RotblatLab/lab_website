@@ -54,9 +54,9 @@ We decided to split the story into two parts and submitted them back-to-back to 
 We received excellent and very positive reviews. The reviewers made real efforts to help us improve the work, thank you!
 What is also very satisfying is that two PhD students, Hila and Shani, each get to be first on a paper, with the other co first and Sufa as well. Here they are
 
-https://royalsocietypublishing.org/rstb/article/381/1960/20250500/483479/The-mitochondrial-chaperone-HSPD1-folds-MTHFD2
+[The mitochondrial chaperone HSPD1 folds MTHFD2](https://royalsocietypublishing.org/rstb/article/381/1960/20250500/483479/The-mitochondrial-chaperone-HSPD1-folds-MTHFD2)
 
-https://royalsocietypublishing.org/rstb/article/381/1960/20260194/483487/HSP60-and-HSP10-depletion-provoke-distinct
+[HSP60 and HSP10 depletion provoke distinct biological responses](https://royalsocietypublishing.org/rstb/article/381/1960/20260194/483487/HSP60-and-HSP10-depletion-provoke-distinct)
 
 What about cancer you might ask. Well, Shatha Alassam , a masters student in the lab asked if the link between HSPD1 and MTHFD2 is relevant to cancer. This is because the one carbon pathway is important for making nucleotides and proliferation so cancer cells really need this pathway to proliferate. The one carbon is actually a target of an important chemotherapy drug, methotrexate.
 Neuroblastoma is a pediatric cancer and the most aggressive neuroblastoma is driven by amplification and/or over expression of the transcription factor MYCN. MYCN drives metabolic reprogramming in neuroblastoma by upregulating the expression of MTHFD2 to promote the one carbon pathway. It also upregulates HSPD1. Hila worked a bit on neuroblastoma and found the surprising finding that HSPD1 depletion leads to MYCN down regulation! A mitochondrial chaperone affecting a nuclear transcription factor.nbsp;Shatha followed up on this and showed that indeed HSPD1 supports MYCN expression and, with our collaborators, Moshe Elkabets and DHANUSH BABU , she found that HSPD1 depletion leads to retarded tumor growth. 
