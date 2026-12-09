@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none" stroke="#0b6e69" stroke-linecap="round">
+  <!-- Placeholder: replace with assets/img/research/translation.jpg -->
+  <path d="M5 115 C 45 95, 75 130, 110 110 S 170 95, 195 105" stroke-width="3" opacity=".6"/>
+  <g fill="#0b6e69" stroke="none" opacity=".35">
+    <ellipse cx="70" cy="110" rx="18" ry="11"/><ellipse cx="74" cy="94" rx="24" ry="15"/>
+    <ellipse cx="140" cy="102" rx="16" ry="10"/><ellipse cx="143" cy="88" rx="21" ry="13"/>
+  </g>
+  <path d="M78 80c-4-12 8-16 4-28s10-14 6-26" stroke-width="2.4" opacity=".6"/>
+  <path d="M146 76c-3-10 7-13 4-22" stroke-width="2.4" opacity=".6"/>
+</svg>

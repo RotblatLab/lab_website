@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none" stroke="#0b6e69" stroke-linecap="round">
+  <!-- Placeholder: replace with assets/img/research/lncrna.jpg -->
+  <path d="M10 130 C 30 120, 40 100, 60 100 v-55 c0-24 30-24 30 0 v55 c20 0 25 -30 45 -30 v-30 c0-18 24-18 24 0 v30 c15 0 20 25 35 35" stroke-width="3" opacity=".6"/>
+  <path d="M64 88h22M64 74h22M64 60h22M139 62h16M139 50h16" stroke-width="1.6" opacity=".5"/>
+  <circle cx="160" cy="120" r="14" fill="#0b6e69" stroke="none" opacity=".25"/>
+</svg>

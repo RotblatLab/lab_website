@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© {{ site.time | date: "%Y" }} Rotblat Lab · {{ site.department }}</p>
+    <ul class="social-links">
+      <li><a href="{{ site.social.orcid }}" rel="noopener">{% include icon.html name="orcid" %}<span class="visually-hidden">ORCID</span></a></li>
+      <li><a href="{{ site.social.linkedin }}" rel="noopener">{% include icon.html name="linkedin" %}<span class="visually-hidden">LinkedIn</span></a></li>
+      <li><a href="{{ site.social.x }}" rel="noopener">{% include icon.html name="x" %}<span class="visually-hidden">X (Twitter)</span></a></li>
+      <li><a href="{{ site.social.facebook }}" rel="noopener">{% include icon.html name="facebook" %}<span class="visually-hidden">Facebook</span></a></li>
+    </ul>
+  </div>
+</footer>

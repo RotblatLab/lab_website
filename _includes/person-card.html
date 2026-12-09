@@ -1,0 +1,23 @@
+{%- assign p = include.person -%}
+<li class="person-card">
+  {% if p.photo and p.photo != "" %}
+    <img class="avatar" src="{{ '/assets/img/' | append: p.photo | relative_url }}" alt="Photo of {{ p.name | split: ',' | first }}" width="112" height="112" loading="lazy">
+  {% else %}
+    {% include initials-avatar.html name=p.name %}
+  {% endif %}
+  <div class="person-body">
+    <h3 class="person-name">{{ p.name | escape }}</h3>
+    <p class="person-role">{{ p.role | escape }}</p>
+    {% if p.years %}<p class="person-years">{{ p.years | escape }}</p>{% endif %}
+    {% if p.email and p.email != "" %}<p class="person-email">{% include icon.html name="email" %} {% include email.html address=p.email %}</p>{% endif %}
+    {% if p.linkedin or p.orcid or p.scholar or p.x or p.cv %}
+    <ul class="person-links">
+      {% if p.orcid %}<li><a href="{{ p.orcid }}" rel="noopener">{% include icon.html name="orcid" %}<span class="visually-hidden">ORCID of {{ p.name }}</span></a></li>{% endif %}
+      {% if p.linkedin %}<li><a href="{{ p.linkedin }}" rel="noopener">{% include icon.html name="linkedin" %}<span class="visually-hidden">LinkedIn of {{ p.name }}</span></a></li>{% endif %}
+      {% if p.scholar %}<li><a href="{{ p.scholar }}" rel="noopener">{% include icon.html name="scholar" %}<span class="visually-hidden">Google Scholar of {{ p.name }}</span></a></li>{% endif %}
+      {% if p.x %}<li><a href="{{ p.x }}" rel="noopener">{% include icon.html name="x" %}<span class="visually-hidden">X (Twitter) of {{ p.name }}</span></a></li>{% endif %}
+      {% if p.cv %}<li><a class="text-link" href="{{ p.cv | relative_url }}">CV (PDF)</a></li>{% endif %}
+    </ul>
+    {% endif %}
+  </div>
+</li>

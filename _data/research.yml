@@ -1,0 +1,45 @@
+# Research areas. Used by the Research page (full text) and the Home page (teaser cards).
+#   id:       anchor on the Research page (research.html#id) - don't change once shared
+#   title:    section heading
+#   summary:  one sentence for the Home page card
+#   body:     paragraphs for the Research page (Markdown; leave a blank line between paragraphs)
+#   image:    optional, e.g. research/translation.jpg (file in assets/img/research/)
+#   image_alt: description of the image, required when image is set
+#   todo:     optional note for the PI; appears only as an HTML comment in the page source
+
+- id: translation
+  title: mRNA translation
+  summary: How cells coordinate protein production, and how cancer cells reshape their proteome to survive stress.
+  image:
+  image_alt:
+  body: |
+    mRNA translation controls protein synthesis. The lab studies how cells coordinate protein production, and the roles of long noncoding RNAs and RNA-binding proteins in this process.
+
+    Cells adapt to stress by changing their protein makeup, and cancer cells tightly regulate their proteome to survive the stressful tumor microenvironment.
+
+- id: lncrna
+  title: Long noncoding RNA (lncRNA)
+  summary: Thousands of long RNAs that do not code for proteins, and how they shape cell decisions and cancer.
+  image:
+  image_alt:
+  body: |
+    Sequencing has revealed thousands of human genes that produce long RNAs that do not code for proteins, more than the roughly 21,000 protein-coding genes. Only a few have been studied, yet they appear to take part in nearly every cellular function.
+
+    They are expressed in tissue-specific patterns and evolve rapidly (only about half are conserved between mouse and primates), and some bind proteins and alter their activity. This links them to cell decision-making, biological complexity, cancer and personalized medicine.
+
+- id: metabolism
+  title: Cancer cell metabolism
+  summary: How tumor cells change their metabolic proteins to cope with metabolic stress.
+  image:
+  image_alt:
+  body: |
+    Tumor cells adapt to metabolic stress by changing the levels of metabolic proteins. A key question is how tumor cells fold the newly synthesized mitochondrial proteins this adaptation requires.
+
+- id: mito-chaperones
+  title: Mitochondrial chaperones
+  summary: The folding machinery that lets tumor cells build the mitochondrial proteins they need.
+  image:
+  image_alt:
+  todo: "TODO: PI to provide text"
+  body: |
+    Mitochondrial chaperones help newly made proteins fold inside mitochondria. We study how cancer cells rely on this folding machinery as they rewire their metabolism, and whether it can be targeted to stop tumor growth.

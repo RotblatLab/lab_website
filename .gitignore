@@ -1,2 +1,16 @@
-# Raw source materials (CV, personal photos) - not published
+# Private: raw source materials (CV, old photos) and the build handover - never published
 materials/
+instructions/
+
+# Jekyll / Ruby build output
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+Gemfile.lock
+vendor/
+.bundle/
+
+# Node (validation tools)
+node_modules/
+package-lock.json

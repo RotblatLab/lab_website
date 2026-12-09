@@ -1,20 +1,74 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rotblat Lab</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 4rem auto; padding: 0 1.25rem; line-height: 1.6; color: #1d1d1f; }
-    h1 { margin-bottom: 0.25rem; }
-    .sub { color: #666; margin-top: 0; }
-    footer { margin-top: 3rem; font-size: 0.85rem; color: #888; }
-  </style>
-</head>
-<body>
-  <h1>Rotblat Lab</h1>
-  <p class="sub">Ben-Gurion University of the Negev</p>
-  <p>Welcome to the Rotblat Lab website. This is a test page; the full site is under construction.</p>
-  <footer>Hosted on GitHub Pages</footer>
-</body>
-</html>
+---
+layout: default
+title: Molecular biology of cancer
+orcid: true
+---
+<section class="hero">
+  {% include hero-graphic.html %}
+  <div class="container hero-inner">
+    <h1>The Rotblat Lab</h1>
+    <p class="hero-tagline">{{ site.tagline }}</p>
+    <!-- TODO: PI to review -->
+    <p class="hero-lead">We study how cancer cells control which proteins they make, and how they fold them, to survive the harsh conditions inside a tumor. Our work focuses on mRNA translation, long noncoding RNAs and the mitochondrial machinery that cancer cells depend on, with the aim of finding new weak points to target.</p>
+    <p class="hero-actions">
+      <a class="button" href="{{ '/research.html' | relative_url }}">Our research</a>
+      <a class="button button-ghost" href="{{ '/team.html' | relative_url }}">Meet the team</a>
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Research areas</h2>
+    <ul class="card-grid">
+      {% for area in site.data.research %}
+      <li class="card">
+        <h3><a class="card-link" href="{{ '/research.html' | relative_url }}#{{ area.id }}">{{ area.title }}</a></h3>
+        <p>{{ area.summary }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Latest publications</h2>
+      <a class="text-link" href="{{ '/publications.html' | relative_url }}">All publications →</a>
+    </div>
+    <div class="js-publications" data-mode="latest" data-limit="3"
+         data-cache="{{ '/data/publications-cache.json' | relative_url }}">
+      <noscript><p>Publications are loaded from ORCID. <a href="https://orcid.org/{{ site.orcid_id }}">See the full list on ORCID</a>.</p></noscript>
+    </div>
+  </div>
+</section>
+
+{% assign news = site.data.news | sort: "date" | reverse %}
+{% if news.size > 0 %}
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Latest news</h2>
+      <a class="text-link" href="{{ '/news.html' | relative_url }}">All news →</a>
+    </div>
+    <ul class="news-list">
+      {% for item in news limit: 3 %}{% include news-item.html item=item %}{% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="container split">
+    <div class="callout">
+      <h2>Interested in joining?</h2>
+      <p>We welcome PhD and MSc applications. Write to {% include email.html address="rotblat@bgu.ac.il" %} with your CV and a few lines about your interests.</p>
+    </div>
+    <div class="funding">
+      <h2>Funding</h2>
+      <p><strong>Worldwide Cancer Research</strong><br>
+      “Powering down: targeting the cancer cell batteries to stop cancer”</p>
+    </div>
+  </div>
+</section>

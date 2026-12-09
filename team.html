@@ -1,0 +1,35 @@
+---
+layout: default
+title: Team
+---
+<div class="container">
+  <header class="page-head">
+    <h1>Team</h1>
+    <p class="lead">The people of the Rotblat Lab, past and present.</p>
+  </header>
+
+  <section aria-labelledby="current-title">
+    <h2 id="current-title" class="section-title">Current members</h2>
+    <ul class="people-grid">
+      {% for person in site.data.people %}
+        {% if person.status == "current" %}{% include person-card.html person=person %}{% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="alumni" aria-labelledby="alumni-title">
+    <!-- TODO: verify spellings and current positions -->
+    <h2 id="alumni-title" class="section-title">Alumni</h2>
+    <ul class="alumni-grid">
+      {% for person in site.data.people %}
+        {% if person.status == "alumni" %}
+        <li>
+          <span class="alumni-name">{{ person.name | escape }}</span>
+          <span class="alumni-role">{{ person.role | escape }}{% if person.years %} · {{ person.years | escape }}{% endif %}</span>
+          {% if person.now and person.now != "" %}<span class="alumni-now">Now: {{ person.now | escape }}</span>{% endif %}
+        </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+</div>

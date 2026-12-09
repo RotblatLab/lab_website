@@ -1,0 +1,33 @@
+---
+layout: default
+title: Research
+---
+<div class="container">
+  <header class="page-head">
+    <h1>Research</h1>
+    <p class="lead">Cancer cells live under constant stress. We study how they adjust the proteins they make, and how they fold them, to survive.</p>
+    <nav class="toc" aria-label="Research areas">
+      <ul>
+        {% for area in site.data.research %}<li><a href="#{{ area.id }}">{{ area.title }}</a></li>{% endfor %}
+      </ul>
+    </nav>
+  </header>
+
+  {% for area in site.data.research %}
+  <section class="research-area" id="{{ area.id }}" aria-labelledby="{{ area.id }}-title">
+    <div class="research-text">
+      {% if area.todo %}<!-- {{ area.todo }} -->{% endif %}
+      <h2 id="{{ area.id }}-title">{{ area.title }}</h2>
+      <div class="prose">{{ area.body | markdownify }}</div>
+    </div>
+    <div class="research-figure">
+      {% if area.image and area.image != "" %}
+        <img src="{{ '/assets/img/' | append: area.image | relative_url }}" alt="{{ area.image_alt }}" loading="lazy">
+      {% else %}
+        <!-- Image placeholder: add assets/img/research/{{ area.id }}.jpg and set `image: research/{{ area.id }}.jpg` in _data/research.yml -->
+        <div class="figure-placeholder figure-{{ area.id }}" aria-hidden="true"></div>
+      {% endif %}
+    </div>
+  </section>
+  {% endfor %}
+</div>

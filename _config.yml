@@ -1,0 +1,58 @@
+﻿title: The Rotblat Lab
+tagline: Molecular biology of cancer
+description: >-
+  The Rotblat Lab at Ben-Gurion University of the Negev studies mRNA translation,
+  long noncoding RNAs and mitochondrial protein folding in cancer.
+department: Department of Life Sciences, Ben-Gurion University of the Negev
+lang: en
+
+# Site address.
+# While the site is served at https://rotblatlab.github.io/lab_website/ keep:
+#   url: "https://rotblatlab.github.io"   baseurl: "/lab_website"
+# When switching to the custom domain (see README), change to:
+#   url: "https://rotblatlab.com"         baseurl: ""
+url: "https://rotblatlab.github.io"
+baseurl: "/lab_website"
+
+orcid_id: "0000-0003-2985-7115"
+contact_email:
+  user: rotblat
+  domain: bgu.ac.il
+
+social:
+  orcid: https://orcid.org/0000-0003-2985-7115
+  linkedin: https://www.linkedin.com/in/barak-rotblat/
+  x: https://twitter.com/BarakRotblat
+  facebook: https://www.facebook.com/RotblatLab/
+
+nav:
+  - { title: Home, url: / }
+  - { title: Research, url: /research.html }
+  - { title: Publications, url: /publications.html }
+  - { title: Team, url: /team.html }
+  - { title: News, url: /news.html }
+  - { title: Blog, url: /blog.html }
+  - { title: Contact, url: /contact.html }
+
+markdown: kramdown
+timezone: Asia/Jerusalem
+
+plugins:
+  - jekyll-seo-tag
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, permalink: "/blog/:year/:month/:day/:title.html" }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts/
+  - instructions/
+  - materials/
+  - node_modules/
+  - package.json
+  - package-lock.json
+  - vendor/
+  - .htmlvalidate.json

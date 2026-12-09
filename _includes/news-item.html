@@ -1,0 +1,8 @@
+{%- assign n = include.item -%}
+<li class="news-item">
+  <time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date | date: "%-d %b %Y" }}</time>
+  <div>
+    <h3>{% if n.link %}<a href="{{ n.link }}">{{ n.title }}</a>{% else %}{{ n.title }}{% endif %}</h3>
+    {% if n.text %}<p>{{ n.text }}</p>{% endif %}
+  </div>
+</li>

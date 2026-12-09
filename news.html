@@ -1,0 +1,19 @@
+---
+layout: default
+title: News
+---
+<div class="container narrow">
+  <header class="page-head">
+    <h1>News</h1>
+    <p class="lead">New papers, grants, awards, talks and people joining the lab.</p>
+  </header>
+
+  {% assign news = site.data.news | sort: "date" | reverse %}
+  {% if news.size > 0 %}
+    <ul class="news-list">
+      {% for item in news %}{% include news-item.html item=item %}{% endfor %}
+    </ul>
+  {% else %}
+    <p class="empty-state">No news yet. Check back soon.</p>
+  {% endif %}
+</div>

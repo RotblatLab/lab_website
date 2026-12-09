@@ -1,0 +1,9 @@
+{%- comment -%}
+  Initials avatar for people without a photo. Usage: {% include initials-avatar.html name=person.name %}
+  Titles after a comma (", PhD") are ignored.
+{%- endcomment -%}
+{%- assign clean = include.name | split: "," | first | strip -%}
+{%- assign parts = clean | split: " " -%}
+{%- assign first_initial = parts.first | slice: 0 -%}
+{%- assign last_initial = parts.last | slice: 0 -%}
+<span class="avatar avatar-initials" aria-hidden="true">{{ first_initial }}{% if parts.size > 1 %}{{ last_initial }}{% endif %}</span>

@@ -1,0 +1,6 @@
+{%- comment -%}
+  Obfuscated email. The HTML shows "user [at] domain"; assets/js/main.js turns it into a mailto: link.
+  Usage: {% include email.html address="name@example.org" %}
+{%- endcomment -%}
+{%- assign e = include.address | split: "@" -%}
+<span class="js-email" data-u="{{ e[0] }}" data-d="{{ e[1] }}">{{ e[0] }} [at] {{ e[1] }}</span>

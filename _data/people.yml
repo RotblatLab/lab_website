@@ -1,0 +1,223 @@
+# Lab members, current and alumni. The Team page is built from this file.
+#
+# Required: name, role, status (current | alumni). Everything else is optional; leave it empty to hide it.
+#   years:    e.g. 2023–
+#   email:    shown obfuscated on the page
+#   photo:    path under assets/img/, e.g. team/bar-edri.jpg  (empty = initials avatar)
+#   linkedin, orcid, scholar, x: full profile URLs (icons appear only when filled)
+#   now:      alumni only - current position
+#   cv:       PI only - e.g. /assets/files/Rotblat_CV.pdf (leave empty until the PDF is in the repo)
+#
+# To move someone to alumni: change `status: current` to `status: alumni` and add `now:`.
+# To add someone: copy a block and edit it. Order in this file = order on the page.
+
+# ---------- Current members ----------
+
+- name: Barak Rotblat, PhD
+  role: Principal Investigator, Associate Professor
+  status: current
+  years: 2014–
+  email: rotblat@bgu.ac.il
+  photo:
+  orcid: https://orcid.org/0000-0003-2985-7115
+  linkedin: https://www.linkedin.com/in/barak-rotblat/
+  x: https://twitter.com/BarakRotblat
+  cv:            # TODO: /assets/files/Rotblat_CV.pdf once the PI provides the PDF
+
+- name: Shai Kaluski, PhD
+  role: Lab Manager
+  status: current
+  years:
+  email: kaluski@post.bgu.ac.il
+  photo:
+
+- name: Bar Edri
+  role: MD/PhD candidate
+  status: current
+  years: 2023–
+  email: edriba@post.bgu.ac.il
+  photo:
+
+- name: Dan Lustiger
+  role: PhD candidate
+  status: current
+  years: 2025–
+  email: danlus@post.bgu.ac.il
+  photo:
+
+- name: Satwata Majumder
+  role: PhD candidate
+  status: current
+  years: 2025–
+  email:         # TODO: email
+  photo:
+
+- name: Bar Biton
+  role: MSc student
+  status: current
+  years: 2026–
+  email:         # TODO: email
+  photo:
+
+# ---------- Alumni ----------
+# TODO: verify spellings, years and current positions (blank `now:` fields).
+
+- name: Gabriel Leprivier
+  role: Visiting scientist
+  status: alumni
+  now: PI, University of Düsseldorf
+
+- name: Soumasri De
+  role: Postdoc (2017–2018)
+  status: alumni
+  now:
+
+- name: Hila Ben-David
+  role: PhD (2019–2025), short postdoc; MSc (2017–2019)
+  status: alumni
+  now:
+
+- name: Gal Mazor
+  role: PhD (2017–2022); MSc (2015–2017)
+  status: alumni
+  now: MD
+
+- name: Tal Levy
+  role: PhD (2018–2023), then lab technician
+  status: alumni
+  now: Lab manager, Segev & Reznik lab
+
+- name: Khawla Alasad
+  role: PhD (2019–2023); MSc (2017–2019)
+  status: alumni
+  now: Medical school
+
+- name: Mai Badarni
+  role: PhD (2019–2023), co-supervised with Moshe Elkabets
+  status: alumni
+  now:
+
+- name: Shani Gabbay
+  role: PhD (2021–2025)
+  status: alumni
+  now: Stability professional leader, Kamada
+
+- name: Shatha Alassam
+  role: MSc (2023–)
+  status: alumni
+  now: Applied researcher, Omerna
+
+- name: Linor Cohen
+  role: MSc (2023–); undergraduate project (2022–2023)
+  status: alumni
+  now:
+
+- name: Haneen Abu Freih
+  role: MSc (2018–2021)
+  status: alumni
+  now: PhD candidate, Elkabets lab, BGU
+
+- name: Mor Varon
+  role: MSc (2016–2018)
+  status: alumni
+  now: PhD candidate, Amir Aharoni lab
+
+- name: Geut Galai
+  role: MSc (2018–2021)
+  status: alumni
+  now: Lab manager, Shai Pilosof lab
+
+- name: Maya Zander
+  role: MSc (2021–2023)
+  status: alumni
+  now:
+
+- name: Ran Marciano
+  role: MSc (2016–2018); lab technician (2018–2019)
+  status: alumni
+  now:
+
+- name: Sonia Sorenau
+  role: Lab manager and main technician (2014–2024)
+  status: alumni
+  now:
+
+- name: Shani Hadar
+  role: Undergraduate lab technician (2015–2016)
+  status: alumni
+  now: MSc candidate, Reut Shalgi lab, Technion
+
+- name: Orly Korchev
+  role: Undergraduate lab technician (2019–2020)
+  status: alumni
+  now:
+
+- name: Ariel Afek
+  role: Undergraduate lab technician (2021–2022)
+  status: alumni
+  now:
+
+- name: Lir Kasuker
+  role: Undergraduate lab technician (2023–2024)
+  status: alumni
+  now:
+
+- name: Amit Cohen
+  role: Undergraduate project (2017–2018)
+  status: alumni
+  now: MSc candidate, Amir Aharoni lab, BGU
+
+- name: Inbar Yorish
+  role: Undergraduate project (2017–2018)
+  status: alumni
+  now:
+
+- name: Shir Horenstien
+  role: Undergraduate project (2019–2020)
+  status: alumni
+  now:
+
+- name: Dana Lash
+  role: Undergraduate project   # TODO: years
+  status: alumni
+  now:
+
+- name: Shauli Timor
+  role: Undergraduate project (2014–2015)
+  status: alumni
+  now:
+
+- name: Daniel Stein
+  role: Undergraduate project (2015–2016)
+  status: alumni
+  now:
+
+- name: Niv Madan
+  role: Undergraduate project (2016–2017)
+  status: alumni
+  now:
+
+- name: Alex Blinzovski
+  role: Undergraduate project (2016–2017)
+  status: alumni
+  now:
+
+- name: Nachi Nathan
+  role: Undergraduate project (2018–2019)
+  status: alumni
+  now:
+
+- name: Noam Ishay
+  role: Undergraduate project (2019–2020)
+  status: alumni
+  now:
+
+- name: Shahar Blau
+  role: Undergraduate project (2023–2024)
+  status: alumni
+  now:
+
+- name: Boris Boguslavski
+  role: Undergraduate project (2023–2024)
+  status: alumni
+  now:

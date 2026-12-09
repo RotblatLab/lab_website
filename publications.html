@@ -1,0 +1,18 @@
+---
+layout: default
+title: Publications
+orcid: true
+---
+<div class="container">
+  <header class="page-head">
+    <h1>Publications</h1>
+    <p class="lead">This list updates automatically from <a href="https://orcid.org/{{ site.orcid_id }}">Barak Rotblat’s ORCID profile</a>.</p>
+  </header>
+
+  <div class="js-publications" data-mode="full"
+       data-cache="{{ '/data/publications-cache.json' | relative_url }}">
+    <noscript><p>This list needs JavaScript. <a href="https://orcid.org/{{ site.orcid_id }}">See all publications on ORCID</a>.</p></noscript>
+  </div>
+
+  <p class="orcid-link"><a class="text-link" href="https://orcid.org/{{ site.orcid_id }}">{% include icon.html name="orcid" %} Full profile on ORCID</a></p>
+</div>

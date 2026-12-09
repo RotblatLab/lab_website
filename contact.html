@@ -1,0 +1,50 @@
+---
+layout: default
+title: Contact
+---
+<div class="container">
+  <header class="page-head">
+    <h1>Contact</h1>
+  </header>
+
+  <div class="contact-grid">
+    <div class="contact-details">
+      <h2>Barak Rotblat, PhD</h2>
+      <p class="person-role">Associate Professor</p>
+
+      <address>
+        Department of Life Sciences<br>
+        Building 40, Room 011<br>
+        Ben-Gurion University of the Negev<br>
+        Beer-Sheva 8410501, Israel
+      </address>
+
+      <dl class="contact-list">
+        <dt>Email</dt>
+        <dd>{% include email.html address="rotblat@bgu.ac.il" %}<br>
+            <span class="muted">Alternative:</span> {% include email.html address="barak.rotblat@gmail.com" %}</dd>
+        <dt>Office</dt>
+        <dd><a href="tel:+97286428806">+972&#8209;8&#8209;642&#8209;8806</a></dd>
+        <dt>Lab</dt>
+        <dd><a href="tel:+97286472119">+972&#8209;8&#8209;647&#8209;2119</a></dd>
+        <dt>Fax</dt>
+        <dd><a href="tel:+97286428920">+972&#8209;8&#8209;642&#8209;8920</a></dd>
+      </dl>
+
+      <h3>Profiles</h3>
+      <ul class="profile-links">
+        <li><a href="{{ site.social.orcid }}">{% include icon.html name="orcid" %} ORCID</a></li>
+        <li><a href="{{ site.social.linkedin }}">{% include icon.html name="linkedin" %} LinkedIn</a></li>
+        <li><a href="{{ site.social.x }}">{% include icon.html name="x" %} X (Twitter)</a></li>
+        <li><a href="{{ site.social.facebook }}">{% include icon.html name="facebook" %} Facebook</a></li>
+      </ul>
+    </div>
+
+    <div class="contact-map">
+      <iframe title="Map of the Ben-Gurion University Marcus Family Campus, Beer-Sheva"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=34.7935%2C31.2575%2C34.8090%2C31.2680&amp;layer=mapnik&amp;marker=31.2627%2C34.8013"
+        loading="lazy"></iframe>
+      <p><a class="text-link" href="https://www.openstreetmap.org/?mlat=31.2627&amp;mlon=34.8013#map=17/31.2627/34.8013">View larger map</a></p>
+    </div>
+  </div>
+</div>

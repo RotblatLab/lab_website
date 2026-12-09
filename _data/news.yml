@@ -1,0 +1,12 @@
+# Short dated news items (new paper, grant, award, new member, talk). Newest are shown first.
+# Copy this block, remove the leading "# " from each line, and fill it in:
+#
+# - date: 2026-12-01
+#   title: New paper in Nature Communications
+#   text: One or two sentences about it.
+#   link: https://doi.org/...        # optional
+#
+# When you add the first item, delete the "[]" line at the bottom.
+# While the list is empty the News page shows "No news yet" and the Home page hides its news strip.
+
+[]
