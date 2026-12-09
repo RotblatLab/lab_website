@@ -14,7 +14,9 @@ Crossref by DOI (one request per second) and marked "authorsSource": "crossref".
 The website also uses these names to fill gaps in the live ORCID list.
 """
 
+import html
 import json
+import re
 import sys
 import time
 import urllib.error
@@ -50,6 +52,21 @@ def val(obj, *path):
     return obj
 
 
+def clean_text(s):
+    """Plain text from an ORCID field.
+
+    Some ORCID records carry markup, e.g. a title with <i>TP73-AS1</i> or a
+    journal named "Cell Death &amp; Disease". The site shows these fields as
+    text, so tags are removed and entities decoded here. Tags are stripped
+    before entities are decoded, so an escaped "&lt;i&gt;" survives as text.
+    """
+    if not s:
+        return s
+    s = re.sub(r"<[^>]+>", "", str(s))
+    s = html.unescape(s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
 def clean_doi(doi):
     if not doi:
         return None
@@ -69,8 +86,8 @@ def parse_summary(s):
                 doi = d
     return {
         "putCode": s.get("put-code"),
-        "title": val(s, "title", "title", "value") or "Untitled",
-        "journal": val(s, "journal-title", "value"),
+        "title": clean_text(val(s, "title", "title", "value")) or "Untitled",
+        "journal": clean_text(val(s, "journal-title", "value")),
         "year": val(s, "publication-date", "year", "value"),
         "month": val(s, "publication-date", "month", "value"),
         "day": val(s, "publication-date", "day", "value"),
@@ -101,12 +118,12 @@ def fetch_works():
             if not work or work.get("put-code") not in by_code:
                 continue
             target = by_code[work["put-code"]]
-            names = [val(c, "credit-name", "value") for c in (val(work, "contributors", "contributor") or [])]
+            names = [clean_text(val(c, "credit-name", "value")) for c in (val(work, "contributors", "contributor") or [])]
             names = [n for n in names if n]
             if names:
                 target["authors"] = names
             if not target["journal"]:
-                target["journal"] = val(work, "journal-title", "value")
+                target["journal"] = clean_text(val(work, "journal-title", "value"))
     return works
 
 

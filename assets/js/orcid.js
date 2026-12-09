@@ -72,6 +72,18 @@
     try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); } catch (e) { /* private mode or full */ }
   }
 
+  /* Plain text from an ORCID field. Some records carry markup, e.g. a title
+     with <i>TP73-AS1</i> or a journal named "Cell Death &amp; Disease", and
+     these fields are shown as text. Tags are stripped before entities are
+     decoded, so an escaped "&lt;i&gt;" survives as text. */
+  function cleanText(s) {
+    if (!s) return s;
+    var withoutTags = String(s).replace(/<[^>]+>/g, "");
+    var box = document.createElement("textarea");
+    box.innerHTML = withoutTags;
+    return box.value.replace(/\s+/g, " ").trim();
+  }
+
   function cleanDoi(doi) {
     if (!doi) return null;
     return String(doi).trim().replace(/^https?:\/\/(dx\.)?doi\.org\//i, "").replace(/^doi:\s*/i, "") || null;
@@ -96,8 +108,8 @@
     }
     return {
       putCode: s["put-code"],
-      title: val(s, ["title", "title", "value"]) || "Untitled",
-      journal: val(s, ["journal-title", "value"]),
+      title: cleanText(val(s, ["title", "title", "value"])) || "Untitled",
+      journal: cleanText(val(s, ["journal-title", "value"])),
       year: val(s, ["publication-date", "year", "value"]),
       month: val(s, ["publication-date", "month", "value"]),
       day: val(s, ["publication-date", "day", "value"]),
@@ -129,9 +141,9 @@
             var work = item.work;
             if (!work || !byCode[work["put-code"]]) return;
             var people = val(work, ["contributors", "contributor"]) || [];
-            var names = people.map(function (c) { return val(c, ["credit-name", "value"]); }).filter(Boolean);
+            var names = people.map(function (c) { return cleanText(val(c, ["credit-name", "value"])); }).filter(Boolean);
             if (names.length) byCode[work["put-code"]].authors = names;
-            if (!byCode[work["put-code"]].journal) byCode[work["put-code"]].journal = val(work, ["journal-title", "value"]);
+            if (!byCode[work["put-code"]].journal) byCode[work["put-code"]].journal = cleanText(val(work, ["journal-title", "value"]));
           });
         }).catch(function () { /* keep going without authors */ });
       })).then(function () {
