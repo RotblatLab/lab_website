@@ -40,6 +40,7 @@
   years: 2023–
   email: edriba@post.bgu.ac.il
   photo: team/bar-edri.jpg
+  linkedin: https://www.linkedin.com/in/bar-edri-5560a7219/
 
 - name: Dan Lustiger
   role: PhD candidate
@@ -47,6 +48,7 @@
   years: 2025–
   email: danlus@post.bgu.ac.il
   photo: team/dan-lustiger.jpg
+  linkedin: https://www.linkedin.com/in/dan-lustiger-biotech/
 
 - name: Satwata Majumder
   role: PhD candidate
@@ -54,6 +56,7 @@
   years: 2025–
   email:         # TODO: email
   photo: team/satwata-majumder.jpg
+  linkedin: https://www.linkedin.com/in/satwata-majumder-476605209/
 
 - name: Bar Biton
   role: MSc student
@@ -69,6 +72,7 @@
   role: Visiting scientist
   status: alumni
   now: PI, University of Düsseldorf
+  linkedin: https://www.linkedin.com/in/gabriel-leprivier-0a0213371/
 
 - name: Soumasri De
   role: Postdoc (2017–2018)
