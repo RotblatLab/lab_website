@@ -201,6 +201,11 @@ a:hover { color: var(--accent-dark); }
 }
 .prose { max-width: 42rem; }
 .research-figure img { border-radius: var(--radius); }
+.area-papers-title { font-size: 1rem; margin: 1.5rem 0 .5rem; color: var(--accent-dark); }
+.area-papers { list-style: none; margin: 0; padding: 0; max-width: 42rem; }
+.area-papers li { padding: .5rem 0; border-top: 1px solid var(--line); font-size: .9375rem; }
+.area-papers .pub-title { display: block; }
+.area-papers .pub-venue { color: var(--ink-soft); }
 .figure-placeholder {
   aspect-ratio: 4 / 3; border-radius: var(--radius); background-color: var(--accent-soft);
   background-repeat: no-repeat; background-position: center; background-size: 70%;

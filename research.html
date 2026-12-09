@@ -19,6 +19,21 @@ title: Research
       {% if area.todo %}<!-- {{ area.todo }} -->{% endif %}
       <h2 id="{{ area.id }}-title">{{ area.title }}</h2>
       <div class="prose">{{ area.body | markdownify }}</div>
+      {% if area.papers.size > 0 %}
+      <h3 class="area-papers-title" id="{{ area.id }}-papers">Selected publications</h3>
+      <ul class="area-papers" aria-labelledby="{{ area.id }}-papers">
+        {% for p in area.papers %}
+        <li>
+          {% if p.doi and p.doi != "" %}
+            <a class="pub-title" href="https://doi.org/{{ p.doi }}" rel="noopener">{{ p.title | escape }}</a>
+          {% else %}
+            <span class="pub-title">{{ p.title | escape }}</span>
+          {% endif %}
+          <span class="pub-venue">{% if p.journal %}<em>{{ p.journal | escape }}</em>{% endif %}{% if p.journal and p.year %} · {% endif %}{{ p.year }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
     </div>
     <div class="research-figure">
       {% if area.image and area.image != "" %}

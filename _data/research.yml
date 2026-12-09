@@ -6,6 +6,10 @@
 #   image:    optional, e.g. research/translation.jpg (file in assets/img/research/)
 #   image_alt: description of the image, required when image is set
 #   todo:     optional note for the PI; appears only as an HTML comment in the page source
+#   papers:   selected publications listed under the area, newest first. A paper may
+#             appear under more than one area.
+#               - { year: 2024, title: "...", journal: "...", doi: 10.xxxx/yyyy }
+#             Leave doi empty for a paper that has none; the title then has no link.
 
 - id: translation
   title: mRNA translation
@@ -16,6 +20,21 @@
     mRNA translation controls protein synthesis. The lab studies how cells coordinate protein production, and the roles of long noncoding RNAs and RNA-binding proteins in this process.
 
     Cells adapt to stress by changing their protein makeup, and cancer cells tightly regulate their proteome to survive the stressful tumor microenvironment.
+  papers:
+    - { year: 2025, title: "Translon: a single term for translated regions", journal: "Nature Methods", doi: 10.1038/s41592-025-02810-3 }
+    - { year: 2025, title: "The EIF4EBP1 gene encoding 4EBP1 is transcriptionally upregulated by MYC and linked to shorter survival in medulloblastoma", journal: "Cell Death Discovery", doi: 10.1038/s41420-025-02601-x }
+    - { year: 2024, title: "mTORC1 regulates cell survival under glucose starvation through 4EBP1/2-mediated translational reprogramming of fatty acid metabolism", journal: "Nature Communications", doi: 10.1038/s41467-024-48386-y }
+    - { year: 2023, title: "The fitness effects of codon composition of the horizontally transferred antibiotic resistance genes intensify at sub-lethal antibiotic levels", journal: "Molecular Biology and Evolution", doi: 10.1093/molbev/msad123 }
+    - { year: 2022, title: "EIF4EBP1 expression in glioblastoma is driven by ETS1- and MYBL2-dependent transcriptional activation", journal: "Cell Death Discovery", doi: 10.1038/s41420-022-00883-z }
+    - { year: 2022, title: "EIF4EBP1 is transcriptionally upregulated by MYCN and associates with poor prognosis in neuroblastoma", journal: "Cell Death Discovery", doi: 10.1038/s41420-022-00963-0 }
+    - { year: 2021, title: "BRD4 methylation by the methyltransferase SETD6 regulates selective transcription to control mRNA translation", journal: "Science Advances", doi: 10.1126/sciadv.abf5374 }
+    - { year: 2020, title: "4EBP1/2 are active under standard cell culture conditions to regulate the translation of specific mRNAs", journal: "Cell Death & Disease", doi: 10.1038/s41419-020-03182-6 }
+    - { year: 2020, title: "How does mTOR sense glucose starvation? AMPK is the usual suspect", journal: "Cell Death Discovery", doi: 10.1038/s41420-020-0260-9 }
+    - { year: 2018, title: "TAp73 contributes to the oxidative stress response by regulating protein synthesis", journal: "PNAS", doi: 10.1073/pnas.1718531115 }
+    - { year: 2018, title: "Puromycin labeling does not allow protein synthesis to be measured in energy-starved cells", journal: "Cell Death & Disease", doi: 10.1038/s41419-017-0056-x }
+    - { year: 2018, title: "Sustained protein synthesis and reduced eEF2K levels in TAp73−/− mice brain: a possible compensatory mechanism", journal: "Cell Cycle", doi: 10.1080/15384101.2018.1553341 }
+    - { year: 2016, title: "Eukaryotic initiation factor 4E-binding protein 1 (4E-BP1): a master regulator of mRNA translation involved in tumorigenesis", journal: "Oncogene", doi: 10.1038/onc.2015.515 }
+    - { year: 2015, title: "Stress-mediated translational control in cancer cells", journal: "BBA – Gene Regulatory Mechanisms", doi: 10.1016/j.bbagrm.2014.11.002 }
 
 - id: lncrna
   title: Long noncoding RNA (lncRNA)
@@ -26,6 +45,13 @@
     Sequencing has revealed thousands of human genes that produce long RNAs that do not code for proteins, more than the roughly 21,000 protein-coding genes. Only a few have been studied, yet they appear to take part in nearly every cellular function.
 
     They are expressed in tissue-specific patterns and evolve rapidly (only about half are conserved between mouse and primates), and some bind proteins and alter their activity. This links them to cell decision-making, biological complexity, cancer and personalized medicine.
+  papers:
+    - { year: 2022, title: "The HHIP-AS1 lncRNA promotes tumorigenicity through stabilization of dynein complex 1 in human SHH-driven tumors", journal: "Nature Communications", doi: 10.1038/s41467-022-31574-z }
+    - { year: 2021, title: "TP73-AS1 is induced by YY1 during TMZ treatment and highly expressed in the aging brain", journal: "Aging", doi: 10.18632/aging.203182 }
+    - { year: 2019, title: "lncRNA in worms – time to meet the neighbors", journal: "Current Opinion in Systems Biology", doi: 10.1016/j.coisb.2018.08.007 }
+    - { year: 2019, title: "The lncRNA TP73-AS1 is linked to aggressiveness in glioblastoma and promotes temozolomide resistance in glioblastoma cancer stem cells", journal: "Cell Death & Disease", doi: 10.1038/s41419-019-1477-5 }
+    - { year: 2019, title: "The long noncoding RNA TP73-AS1 promotes tumorigenicity of medulloblastoma cells", journal: "International Journal of Cancer", doi: 10.1002/ijc.32400 }
+    - { year: 2017, title: "Long noncoding RNA: noncoding and not coded", journal: "Cell Death Discovery", doi: 10.1038/cddiscovery.2016.104 }
 
 - id: metabolism
   title: Cancer cell metabolism
@@ -34,6 +60,12 @@
   image_alt:
   body: |
     Tumor cells adapt to metabolic stress by changing the levels of metabolic proteins. A key question is how tumor cells fold the newly synthesized mitochondrial proteins this adaptation requires.
+  papers:
+    - { year: 2024, title: "mTORC1 regulates cell survival under glucose starvation through 4EBP1/2-mediated translational reprogramming of fatty acid metabolism", journal: "Nature Communications", doi: 10.1038/s41467-024-48386-y }
+    - { year: 2020, title: "The Amuvatinib derivative N-(2H-1,3-benzodioxol-5-yl)-4-{thieno[3,2-d]pyrimidin-4-yl}piperazine-1-carboxamide inhibits mitochondria and kills tumor cells under glucose starvation", journal: "International Journal of Molecular Sciences", doi: 10.3390/ijms21031041 }
+    - { year: 2020, title: "How does mTOR sense glucose starvation? AMPK is the usual suspect", journal: "Cell Death Discovery", doi: 10.1038/s41420-020-0260-9 }
+    - { year: 2019, title: "High-throughput screening identified compounds sensitizing tumor cells to glucose starvation in culture and VEGF inhibitors in vivo", journal: "Cancers", doi: 10.3390/cancers11020156 }
+    - { year: 2015, title: "Loss of the tumor suppressor Hace1 leads to ROS-dependent glutamine addiction", journal: "Oncogene", doi: 10.1038/onc.2014.316 }
 
 - id: mito-chaperones
   title: Mitochondrial chaperones
@@ -43,3 +75,10 @@
   todo: "TODO: PI to provide text"
   body: |
     Mitochondrial chaperones help newly made proteins fold inside mitochondria. We study how cancer cells rely on this folding machinery as they rewire their metabolism, and whether it can be targeted to stop tumor growth.
+  papers:
+    - { year: 2026, title: "HSPD1 promotes neuroblastoma by augmenting MYCN expression", journal: "bioRxiv (preprint)", doi: 10.64898/2026.09.03.749066 }
+    - { year: 2026, title: "HSP60 and HSP10 depletion provoke distinct biological responses", journal: "Philosophical Transactions of the Royal Society B", doi: 10.1098/rstb.2026.0194 }
+    - { year: 2026, title: "The mitochondrial chaperone HSPD1 folds MTHFD2 independently of its co-chaperone HSPE1", journal: "Philosophical Transactions of the Royal Society B", doi: 10.1098/rstb.2025.0500 }
+    - { year: 2023, title: "Ecological network analysis reveals cancer-dependent chaperone-client interaction structure and robustness", journal: "Nature Communications", doi: 10.1038/s41467-023-41906-2 }
+    - { year: 2023, title: "Gene expression and drug sensitivity analysis of mitochondrial chaperones reveals that HSPD1 and TRAP1 expression correlates with sensitivity to inhibitors of DNA replication and mitosis", journal: "Biology", doi: 10.3390/biology12070988 }
+    - { year: 2020, title: "Pan-cancer analysis of mitochondria chaperone-client co-expression reveals chaperone functional partitioning", journal: "Cancers", doi: 10.3390/cancers12040825 }
