@@ -1,7 +1,7 @@
 {
  "source": "orcid",
  "orcid": "0000-0003-2985-7115",
- "fetched": "2026-12-09T13:40:07Z",
+ "fetched": "2026-12-09T13:46:55Z",
  "works": [
   {
    "putCode": 236128829,
@@ -53,6 +53,36 @@
     "Shimon Bershtein",
     "Anat Ben-Zvi",
     "Barak Rotblat"
+   ]
+  },
+  {
+   "putCode": 236130731,
+   "title": "Defending synthetic DNA orders against intra-order splitting-based obfuscation",
+   "journal": "Nature Communications",
+   "year": "2026",
+   "month": "09",
+   "day": "28",
+   "type": "journal-article",
+   "doi": "10.1038/s41467-026-77459-3",
+   "url": "http://dx.doi.org/10.1038/s41467-026-77459-3",
+   "authors": [
+    "Shaked Tayouri-Attia",
+    "Vladislav Kogan",
+    "Jacob Beal",
+    "Tal Levy",
+    "Dor Farbiash",
+    "Kevin Flyangolts",
+    "Steven T. Murphy",
+    "Tom Mitchell",
+    "Ryan Doughty",
+    "Felix Quintana",
+    "Joshua Stallings",
+    "Michael Nute",
+    "Gene D. Godbold",
+    "Todd J. Treangen",
+    "Barak Rotblat",
+    "Isana Veksler-Lublinsky",
+    "Rami Puzis"
    ]
   },
   {
@@ -364,6 +394,27 @@
     "Shani Gabbay",
     "Moshe Elkabets",
     "Barak Rotblat"
+   ]
+  },
+  {
+   "putCode": 236130716,
+   "title": "The Fitness Effects of Codon Composition of the Horizontally Transferred Antibiotic Resistance Genes Intensify at Sub-lethal Antibiotic Levels.",
+   "journal": "Molecular biology and evolution",
+   "year": "2023",
+   "month": "06",
+   "day": "01",
+   "type": "journal-article",
+   "doi": "10.1093/molbev/msad123",
+   "url": "https://europepmc.org/articles/PMC10246835",
+   "authors": [
+    "Shaferman M",
+    "Gencel M",
+    "Alon N",
+    "Alasad K",
+    "Rotblat B",
+    "Serohijos AWR",
+    "Alfonta L",
+    "Bershtein S"
    ]
   },
   {
