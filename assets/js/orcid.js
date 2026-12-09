@@ -196,8 +196,49 @@
 
   /* ---------- rendering ---------- */
 
-  function sortWorks(works) {
-    return works.slice().sort(function (a, b) {
+  /* Words of a title, for comparing two records. Short words are dropped so
+     that "the", "of" and "and" do not make unrelated titles look alike. */
+  function titleWords(t) {
+    var seen = {}, out = [];
+    String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").split(" ").forEach(function (w) {
+      if (w.length > 2 && !seen[w]) { seen[w] = true; out.push(w); }
+    });
+    return out;
+  }
+
+  /* How much two titles overlap, measured against the shorter one, because a
+     published version often adds words to its preprint's title. 1 means every
+     word of the shorter title appears in the longer. */
+  function titleOverlap(a, b) {
+    var A = titleWords(a), B = titleWords(b);
+    if (!A.length || !B.length) return 0;
+    var inB = {}, shared = 0;
+    B.forEach(function (w) { inB[w] = true; });
+    A.forEach(function (w) { if (inB[w]) shared++; });
+    return shared / Math.min(A.length, B.length);
+  }
+
+  /* Drop a preprint when the same paper is also present as a published work.
+     ORCID keeps both records, which would otherwise list the paper twice.
+     The threshold is deliberately high: across this record the true pairs
+     score 1.00 while the closest unrelated pair scores 0.62. A preprint with
+     no published version in the list is kept, badge and all. */
+  var DUPLICATE_TITLE_OVERLAP = 0.9;
+
+  function dropSupersededPreprints(works) {
+    var published = works.filter(function (w) { return w.type !== "preprint"; });
+    if (!published.length) return works.slice();
+    return works.filter(function (w) {
+      if (w.type !== "preprint") return true;
+      return !published.some(function (p) {
+        return titleOverlap(w.title, p.title) >= DUPLICATE_TITLE_OVERLAP;
+      });
+    });
+  }
+
+  /* The list as shown: superseded preprints removed, newest first. */
+  function prepareWorks(works) {
+    return dropSupersededPreprints(works).sort(function (a, b) {
       return (parseInt(b.year, 10) || 0) - (parseInt(a.year, 10) || 0) ||
              (parseInt(b.month, 10) || 0) - (parseInt(a.month, 10) || 0) ||
              (parseInt(b.day, 10) || 0) - (parseInt(a.day, 10) || 0) ||
@@ -245,7 +286,7 @@
   }
 
   function renderLatest(container, result, limit) {
-    var works = sortWorks(result.data.works).slice(0, limit);
+    var works = prepareWorks(result.data.works).slice(0, limit);
     var ul = el("ul", { class: "pub-list" }, works.map(renderWork));
     container.textContent = "";
     if (result.fallback) container.appendChild(fallbackNotice(result.data));
@@ -253,7 +294,7 @@
   }
 
   function renderFull(container, result) {
-    var all = sortWorks(result.data.works);
+    var all = prepareWorks(result.data.works);
     var years = [];
     all.forEach(function (w) { if (w.year && years.indexOf(w.year) === -1) years.push(w.year); });
     var oldest = years[years.length - 1], newest = years[0];
