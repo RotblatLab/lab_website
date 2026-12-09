@@ -19,8 +19,14 @@
   var ORCID_ID = "0000-0003-2985-7115";            // the one place the ORCID iD lives in JS
   var API = "https://pub.orcid.org/v3.0/" + ORCID_ID;
   var PROFILE_URL = "https://orcid.org/" + ORCID_ID;
-  var STORAGE_KEY = "rotblat-publications-v1";
-  var MAX_AGE_MS = 24 * 60 * 60 * 1000;
+  // Bumping the version suffix retires every visitor's stored copy at once, which is
+  // the only way to clear a list that went stale before its age ran out. A reload does
+  // not touch localStorage, so without this a reader is stuck until the age expires.
+  var STORAGE_KEY = "rotblat-publications-v2";
+  // One hour. This only spares ORCID a request per reader per hour; it is not worth
+  // showing a day-old list for, which is what the previous 24 hours did after the
+  // publication list was updated.
+  var MAX_AGE_MS = 60 * 60 * 1000;
   var BULK_SIZE = 100;                              // ORCID limit for /works/{codes}
   var HIGHLIGHT = /rotblat/i;                       // author name shown in bold
   var TYPE_LABELS = { "preprint": "Preprint", "conference-paper": "Conference", "book-chapter": "Chapter", "book": "Book", "review": "Review" };
