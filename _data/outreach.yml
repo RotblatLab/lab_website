@@ -1,0 +1,55 @@
+# Public-facing work: the podcast, films, and pieces written for a wider audience.
+# The Outreach page is built from this file, in the order below.
+#
+#   title:      the item's name, shown as the heading
+#   lang:       language code when the title is not in English, e.g. he
+#               (the page then marks it so screen readers read it correctly
+#                and right-to-left text runs the right way)
+#   subtitle:   English meaning of a non-English title
+#   kind:       short label above the title, e.g. Podcast, Film, Essay
+#   meta:       one short line, e.g. "In Hebrew · since 2020"
+#   body:       a sentence or two (Markdown; blank line between paragraphs)
+#   link:       full URL for somewhere else, or a path like /blog/... on this site
+#   link_text:  the wording of the link
+
+- kind: Podcast
+  title: ביולוגיה ללא-ביולוגים
+  lang: he
+  subtitle: Biology for Non-Biologists
+  meta: In Hebrew · new episodes since 2020
+  link: https://open.spotify.com/show/4zurWhmYuEWdzaFVtNxt4J
+  link_text: Listen on Spotify
+  body: |
+    A podcast in Hebrew for everyone, including people who are not biologists. In each
+    episode we interview a scientist about their research and about the path their
+    career took to get there.
+
+    It accompanies the Biology for Non-Biologists course at Ben-Gurion University of the
+    Negev, presented with Dr. Debbie Toiber.
+
+- kind: Film
+  title: Building a scientific community
+  meta: Short film · in English
+  link: https://youtu.be/n8S13FQ8g0o
+  link_text: Watch the film
+  body: |
+    The story of how a group of young group leaders built a conference, and a community,
+    of their own.
+
+- kind: Essay
+  title: Building a Scientific Community – DIY for Young PIs
+  meta: Naturejobs blog · 2018
+  link: /blog/2018/01/22/nature-jobs.html
+  link_text: Read the post
+  body: |
+    What we did to build that community, and what we learned, written for other
+    researchers starting their own labs.
+
+- kind: Essay
+  title: Nomad scientists and the ones left behind
+  meta: eLife · 2017
+  link: /blog/2017/07/11/nomad-scientists.html
+  link_text: Read the post
+  body: |
+    On why researchers who cannot spend years abroad should not be penalised for it, and
+    what that costs the diversity of the scientific workforce.

@@ -285,6 +285,23 @@ a:hover { color: var(--accent-dark); }
 .post-image { border-radius: var(--radius); margin-bottom: 1.5rem; }
 .back-link { margin-top: 2.5rem; }
 
+/* ---------- Outreach ---------- */
+.outreach-list { list-style: none; margin: 0; padding: 0; }
+.outreach-item { padding: 1.75rem 0; border-bottom: 1px solid var(--line); }
+.outreach-item:last-child { border-bottom: 0; }
+.outreach-item h2 { font-size: 1.4rem; margin: 0 0 .2rem; }
+.outreach-kind {
+  margin: 0 0 .35rem; font-size: .75rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; color: var(--accent-dark);
+}
+.outreach-subtitle { margin: 0 0 .15rem; color: var(--ink); font-weight: 600; }
+.outreach-meta { margin: 0 0 .75rem; color: var(--ink-soft); font-size: .9375rem; }
+.outreach-item .prose p:last-child { margin-bottom: 0; }
+
+.podcast-promo { padding: 1.75rem; border-radius: var(--radius); border: 1px solid var(--line); background: var(--bg); }
+.podcast-promo h3 { font-size: 1.5rem; margin: 0 0 .2rem; }
+.podcast-promo p:last-child { margin-bottom: 0; }
+
 /* ---------- Contact ---------- */
 .contact-grid { display: grid; gap: 2rem; }
 @media (min-width: 52rem) { .contact-grid { grid-template-columns: 1fr 1fr; } }

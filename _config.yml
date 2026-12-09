@@ -24,6 +24,7 @@ social:
   linkedin: https://www.linkedin.com/in/barak-rotblat/
   x: https://twitter.com/BarakRotblat
   facebook: https://www.facebook.com/RotblatLab/
+  spotify: https://open.spotify.com/show/4zurWhmYuEWdzaFVtNxt4J
 
 nav:
   - { title: Home, url: / }
@@ -32,6 +33,7 @@ nav:
   - { title: Team, url: /team.html }
   - { title: News, url: /news.html }
   - { title: Blog, url: /blog.html }
+  - { title: Outreach, url: /outreach.html }
   - { title: Contact, url: /contact.html }
 
 markdown: kramdown

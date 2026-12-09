@@ -1,0 +1,39 @@
+---
+layout: default
+title: Outreach
+---
+<div class="container narrow">
+  <header class="page-head">
+    <h1>Outreach</h1>
+    <p class="lead">Talking about science with people outside the lab, and about the life of a researcher.</p>
+  </header>
+
+  {% assign items = site.data.outreach %}
+  {% if items.size > 0 %}
+    <ul class="outreach-list">
+      {% for item in items %}
+      <li class="outreach-item">
+        {% if item.kind %}<p class="outreach-kind">{{ item.kind }}</p>{% endif %}
+        {%- comment -%}
+          A non-English title sits in <bdi>, which runs it in its own direction
+          (so Hebrew reads right-to-left) while the heading stays aligned with
+          the rest of the page. lang lets a screen reader say it correctly.
+        {%- endcomment -%}
+        <h2>{% if item.lang %}<bdi lang="{{ item.lang }}">{{ item.title }}</bdi>{% else %}{{ item.title }}{% endif %}</h2>
+        {% if item.subtitle %}<p class="outreach-subtitle">{{ item.subtitle }}</p>{% endif %}
+        {% if item.meta %}<p class="outreach-meta">{{ item.meta }}</p>{% endif %}
+        <div class="prose">{{ item.body | markdownify }}</div>
+        {% if item.link %}
+          {% if item.link contains "://" %}
+            <p><a class="text-link" href="{{ item.link }}" rel="noopener">{{ item.link_text | default: "Find out more" }} →</a></p>
+          {% else %}
+            <p><a class="text-link" href="{{ item.link | relative_url }}">{{ item.link_text | default: "Find out more" }} →</a></p>
+          {% endif %}
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="empty-state">Nothing here yet. Check back soon.</p>
+  {% endif %}
+</div>

@@ -59,6 +59,26 @@ orcid: true
 </section>
 {% endif %}
 
+{% assign podcast = site.data.outreach | first %}
+{% if podcast %}
+<section class="section section-tint">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Outreach</h2>
+      <a class="text-link" href="{{ '/outreach.html' | relative_url }}">All outreach →</a>
+    </div>
+    <div class="podcast-promo">
+      <p class="outreach-kind">{{ podcast.kind }}</p>
+      <h3>{% if podcast.lang %}<bdi lang="{{ podcast.lang }}">{{ podcast.title }}</bdi>{% else %}{{ podcast.title }}{% endif %}</h3>
+      <p class="outreach-subtitle">{{ podcast.subtitle }} · {{ podcast.meta }}</p>
+      <p>We interview scientists about their research and how their careers took shape, for
+      anyone curious about biology.</p>
+      <p><a class="text-link" href="{{ '/outreach.html' | relative_url }}">About the podcast →</a></p>
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="section">
   <div class="container split">
     <div class="callout">

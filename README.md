@@ -15,6 +15,7 @@ The site is built with [Jekyll](https://jekyllrb.com/), which GitHub Pages runs 
 | News items | `_data/news.yml` |
 | Research text (Research page and the Home cards) | `_data/research.yml` |
 | Blog posts | one file per post in `_posts/` |
+| Outreach items (the podcast, films, essays) | `_data/outreach.yml` |
 | Home page text, funding, "join us" box | `index.html` |
 | Contact details | `contact.html` |
 | Menu, social links, site title | `_config.yml` |
@@ -62,6 +63,22 @@ The newest three also appear on the Home page.
 
 ### Write a blog post
 Copy `_drafts/example-post.md` into `_posts/` and name it `YYYY-MM-DD-short-title.md`. Fill in the title, author and excerpt at the top, and write the post in Markdown below the `---` line.
+
+### Add an outreach item
+Open `_data/outreach.yml` and copy an existing block. Order in the file is the order on
+the page, and the first item is the one shown on the Home page.
+
+```yaml
+- kind: Podcast            # short label above the title
+  title: Name of the thing
+  lang: he                 # only when the title is not in English
+  subtitle: What it means in English
+  meta: In Hebrew · since 2020
+  link: https://...        # or a path on this site, e.g. /blog/2018/01/22/nature-jobs.html
+  link_text: Listen on Spotify
+  body: |
+    A sentence or two. Leave a blank line between paragraphs.
+```
 
 ### Edit research text
 Open `_data/research.yml`. Each area has a `summary` (one sentence, used on the Home page) and a `body` (the Research page; leave a blank line between paragraphs). To add a picture, save it in `assets/img/research/` and set `image:` and `image_alt:`.
