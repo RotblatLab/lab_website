@@ -312,7 +312,9 @@ a:hover { color: var(--accent-dark); }
 .featured-label { margin: 0 0 .2rem; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent-dark); }
 .featured-title { margin: 0; font-weight: 600; }
 .featured-body { margin: .25rem 0 0; color: var(--ink-soft); font-size: .9375rem; }
-#funding-thanks { margin-top: 1.25rem; }
+/* The gap is only needed to separate the thanks from a named current grant above
+   it. With no current grant the heading's own margin is enough. */
+.funding p + #funding-thanks { margin-top: 1.25rem; }
 .funding-list { margin: .4rem 0 0; padding: 0; list-style: none; }
 .funding-list li { padding: .3rem 0; border-top: 1px solid var(--line); font-size: .9375rem; color: var(--ink-soft); }
 .podcast-promo p:last-child { margin-bottom: 0; }
