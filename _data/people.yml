@@ -4,7 +4,10 @@
 #   years:    e.g. 2023–
 #   email:    shown obfuscated on the page
 #   photo:    path under assets/img/, e.g. team/bar-edri.jpg  (empty = initials avatar)
-#   linkedin, orcid, scholar, x: full profile URLs (icons appear only when filled)
+#   linkedin, orcid, scholar, x: full profile URLs (icons appear only when filled).
+#             For an alumnus, filling linkedin turns their name into a link instead.
+#             Copy the URL from the address bar of the profile and cut anything from
+#             the "?" onwards; links copied out of search results carry tracking.
 #   now:      alumni only - current position
 #   cv:       PI only - e.g. /assets/files/Rotblat_CV.pdf (leave empty until the PDF is in the repo)
 #

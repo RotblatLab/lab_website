@@ -24,7 +24,18 @@ title: Team
       {% for person in site.data.people %}
         {% if person.status == "alumni" %}
         <li>
-          <span class="alumni-name">{{ person.name | escape }}</span>
+          {%- comment -%}
+            An alumnus with a LinkedIn URL has their name linked to it; the rest stay
+            as plain text. The visually hidden words tell a screen reader where the
+            link goes, since "Hila Ben-David" alone does not say it is a profile.
+          {%- endcomment -%}
+          <span class="alumni-name">
+            {%- if person.linkedin and person.linkedin != "" -%}
+              <a href="{{ person.linkedin }}" rel="noopener">{{ person.name | escape }}<span class="visually-hidden"> on LinkedIn</span></a>
+            {%- else -%}
+              {{ person.name | escape }}
+            {%- endif -%}
+          </span>
           <span class="alumni-role">{{ person.role | escape }}{% if person.years %} · {{ person.years | escape }}{% endif %}</span>
           {% if person.now and person.now != "" %}<span class="alumni-now">Now: {{ person.now | escape }}</span>{% endif %}
         </li>
