@@ -59,20 +59,3 @@
   links:
     - { text: Watch the film, url: "https://youtu.be/n8S13FQ8g0o" }
 
-- kind: Essay
-  title: Building a Scientific Community – DIY for Young PIs
-  meta: Naturejobs blog · 2018
-  body: |
-    What we did to build that community, and what we learned, written for other
-    researchers starting their own labs.
-  links:
-    - { text: Read the post, url: /blog/2018/01/22/nature-jobs.html }
-
-- kind: Essay
-  title: Nomad scientists and the ones left behind
-  meta: eLife · 2017
-  body: |
-    On why researchers who cannot spend years abroad should not be penalised for it, and
-    what that costs the diversity of the scientific workforce.
-  links:
-    - { text: Read the post, url: /blog/2017/07/11/nomad-scientists.html }
