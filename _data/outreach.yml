@@ -27,6 +27,15 @@
     Negev, presented with Dr. Debbie Toiber.
   links:
     - { text: Listen on Spotify, url: "https://open.spotify.com/show/4zurWhmYuEWdzaFVtNxt4J", lang: he }
+  # One episode singled out on the Home page. Remove this block to drop the panel,
+  # or point it at another episode. note says what a visitor should know before
+  # clicking, such as an episode being in a different language from the rest.
+  featured:
+    title: "Episode 22: Prof. Dr. Björn Schumacher"
+    note: In English
+    lang: en
+    body: Genome stability in ageing, reproduction and disease, with Björn Schumacher of the University of Cologne.
+    url: https://open.spotify.com/episode/2brghkzTNMOGWS7y5RedaX
 
 - kind: Video
   title: מה זה סרטן?

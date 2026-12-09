@@ -1,0 +1,25 @@
+# Funding bodies that have supported the lab, shown in the Funding box on the Home page.
+#
+# current: the flagship grant, named with its project title. Clear it (current:) to
+#          show only the thank-you list.
+# agencies: every body that has funded lab work, in the order of the first grant
+#           from each, oldest first. Add a new one at the end. Give the full name
+#           with the familiar short form in brackets, so a reader who knows only
+#           one of the two still recognises it.
+#
+# Taken from the Research Grants section of the PI's CV. Personal fellowships from
+# before the lab opened are not listed here.
+
+current:
+  agency: Worldwide Cancer Research
+  project: "Powering down: targeting the cancer cell batteries to stop cancer"
+
+agencies:
+  - Israel Science Foundation (ISF)
+  - National Institute for Biotechnology in the Negev (NIBN)
+  - Israeli Ministry of Science and Technology and the German Cancer Research Center (MOST–DKFZ)
+  - The Wolfson Family Charitable Trust
+  - Israel Cancer Research Foundation (ICRF)
+  - Israel Ministry of Defense, Directorate of Defense Research and Development (MAFAT)
+  - Worldwide Cancer Research
+  - Planning and Budgeting Committee of the Council for Higher Education (VATAT)

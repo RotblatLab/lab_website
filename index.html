@@ -73,6 +73,13 @@ orcid: true
       <p class="outreach-subtitle">{{ podcast.subtitle }} · {{ podcast.meta }}</p>
       <p>We interview scientists about their research and how their careers took shape, for
       anyone curious about biology.</p>
+      {% if podcast.featured %}
+      <div class="featured-episode">
+        <p class="featured-label">Featured episode · {{ podcast.featured.note }}</p>
+        <p class="featured-title"><a href="{{ podcast.featured.url }}"{% if podcast.featured.lang %} hreflang="{{ podcast.featured.lang }}"{% endif %} rel="noopener">{{ podcast.featured.title | escape }}</a></p>
+        {% if podcast.featured.body %}<p class="featured-body">{{ podcast.featured.body | escape }}</p>{% endif %}
+      </div>
+      {% endif %}
       <p><a class="text-link" href="{{ '/outreach.html' | relative_url }}">About the podcast →</a></p>
     </div>
   </div>
@@ -87,8 +94,18 @@ orcid: true
     </div>
     <div class="funding">
       <h2>Funding</h2>
-      <p><strong>Worldwide Cancer Research</strong><br>
-      “Powering down: targeting the cancer cell batteries to stop cancer”</p>
+      {% if site.data.funding.current %}
+      <p><strong>{{ site.data.funding.current.agency | escape }}</strong><br>
+      “{{ site.data.funding.current.project | escape }}”</p>
+      {% endif %}
+      {% if site.data.funding.agencies %}
+      <p id="funding-thanks">Our work has been made possible by the generous support of:</p>
+      <ul class="funding-list" aria-labelledby="funding-thanks">
+        {% for agency in site.data.funding.agencies %}
+        <li>{{ agency | escape }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
     </div>
   </div>
 </section>

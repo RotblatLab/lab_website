@@ -179,7 +179,9 @@ a:hover { color: var(--accent-dark); }
 .card-link:focus-visible { outline: none; }
 .card:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
 
-.split { display: grid; gap: 1.5rem; }
+/* align-items: start keeps each box as tall as its own content, so the shorter
+   one does not stretch into a block of empty colour beside a longer neighbour. */
+.split { display: grid; gap: 1.5rem; align-items: start; }
 @media (min-width: 48rem) { .split { grid-template-columns: 3fr 2fr; } }
 .callout { padding: 1.75rem; border-radius: var(--radius); background: var(--accent); color: #fff; }
 .callout a { color: #fff; }
@@ -306,6 +308,13 @@ a:hover { color: var(--accent-dark); }
 
 .podcast-promo { padding: 1.75rem; border-radius: var(--radius); border: 1px solid var(--line); background: var(--bg); }
 .podcast-promo h3 { font-size: 1.5rem; margin: 0 0 .2rem; }
+.featured-episode { margin: 1.1rem 0; padding: .85rem 1.1rem; border-left: 4px solid var(--accent); background: #fff; border-radius: 0 var(--radius) var(--radius) 0; }
+.featured-label { margin: 0 0 .2rem; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent-dark); }
+.featured-title { margin: 0; font-weight: 600; }
+.featured-body { margin: .25rem 0 0; color: var(--ink-soft); font-size: .9375rem; }
+#funding-thanks { margin-top: 1.25rem; }
+.funding-list { margin: .4rem 0 0; padding: 0; list-style: none; }
+.funding-list li { padding: .3rem 0; border-top: 1px solid var(--line); font-size: .9375rem; color: var(--ink-soft); }
 .podcast-promo p:last-child { margin-bottom: 0; }
 
 /* ---------- Contact ---------- */
