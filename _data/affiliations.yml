@@ -1,0 +1,10 @@
+# Institutional affiliations shown in the home-page hero.
+# An entry with a `logo` is shown as an image; one without is shown as a text link.
+# The faculty and department have no logos of their own (their sites use the BGU logo).
+- name: Ben-Gurion University of the Negev
+  url: https://www.bgu.ac.il/en/
+  logo: /assets/img/logos/bgu.svg
+- name: Faculty of Natural Sciences
+  url: https://www.bgu.ac.il/en/u/faculties/natural-sciences/
+- name: Department of Life Sciences
+  url: https://www.bgu.ac.il/en/u/faculties/natural-sciences/departments/life-sciences/

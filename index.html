@@ -14,6 +14,13 @@ orcid: true
       <a class="button" href="{{ '/research.html' | relative_url }}">Our research</a>
       <a class="button button-ghost" href="{{ '/team.html' | relative_url }}">Meet the team</a>
     </p>
+    {% if site.data.affiliations %}
+    <ul class="hero-affiliations" aria-label="Affiliations">
+      {% for a in site.data.affiliations %}
+      <li><a href="{{ a.url }}" rel="noopener">{% if a.logo %}<img src="{{ a.logo | relative_url }}" alt="{{ a.name | escape }}" width="178" height="44">{% else %}{{ a.name | escape }}{% endif %}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
   </div>
 </section>
 
