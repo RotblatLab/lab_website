@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" fill="none" stroke="#0b6e69" stroke-linecap="round">
-  <!-- Placeholder: replace with assets/img/research/metabolism.jpg -->
-  <circle cx="100" cy="75" r="42" stroke-width="3" opacity=".55"/>
-  <path d="M100 33l8 6-8 6M100 117l-8-6 8-6" stroke-width="2.4" opacity=".6"/>
-  <g fill="#0b6e69" stroke="none" opacity=".35">
-    <circle cx="58" cy="75" r="7"/><circle cx="142" cy="75" r="7"/><circle cx="100" cy="33" r="5"/><circle cx="100" cy="117" r="5"/>
-  </g>
-  <path d="M20 40h20M20 110h20M160 40h20M160 110h20" stroke-width="2" opacity=".35"/>
-</svg>

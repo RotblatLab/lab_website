@@ -29,7 +29,8 @@ orcid: true
     <h2 class="section-title">Research areas</h2>
     <ul class="card-grid">
       {% for area in site.data.research %}
-      <li class="card">
+      <li class="card{% if area.image and area.image != "" %} card-has-figure{% endif %}">
+        {% if area.image and area.image != "" %}<div class="card-figure"><img src="{{ '/assets/img/' | append: area.image | relative_url }}" alt="" loading="lazy"></div>{% endif %}
         <h3><a class="card-link" href="{{ '/research.html' | relative_url }}#{{ area.id }}">{{ area.title }}</a></h3>
         <p>{{ area.summary }}</p>
       </li>

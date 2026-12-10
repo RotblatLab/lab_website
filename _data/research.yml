@@ -1,5 +1,6 @@
 # Research areas. Used by the Research page (full text) and the Home page (teaser cards).
 #   id:       anchor on the Research page (research.html#id) - don't change once shared
+#   aliases:  optional old ids that should still lead here (e.g. after merging areas)
 #   title:    section heading
 #   summary:  one sentence for the Home page card
 #   body:     paragraphs for the Research page (Markdown; leave a blank line between paragraphs)
@@ -12,14 +13,17 @@
 #             Leave doi empty for a paper that has none; the title then has no link.
 
 - id: translation
-  title: mRNA translation
-  summary: How cells coordinate protein production, and how cancer cells reshape their proteome to survive stress.
-  image:
-  image_alt:
+  aliases: [metabolism]
+  title: mRNA translation and cancer metabolism
+  summary: How cancer cells control protein production to reshape their proteome and metabolism and survive stress.
+  image: research/translation.png
+  image_alt: "Scheme of tumor cells under glucose starvation. With 4EBP present, translation of ACACA mRNA stays low, cells favor fatty acid oxidation, keep NADPH and glutathione high, limit ROS and survive. Without 4EBP, ACACA is highly translated, fatty acid synthesis consumes NADPH, glutathione drops, ROS builds up and cells die."
   body: |
     mRNA translation controls protein synthesis. The lab studies how cells coordinate protein production, and the roles of long noncoding RNAs and RNA-binding proteins in this process.
 
     Cells adapt to stress by changing their protein makeup, and cancer cells tightly regulate their proteome to survive the stressful tumor microenvironment.
+
+    Tumor cells adapt to metabolic stress by changing the levels of metabolic proteins. A key question is how tumor cells fold the newly synthesized mitochondrial proteins this adaptation requires.
   papers:
     - { year: 2025, title: "Translon: a single term for translated regions", journal: "Nature Methods", doi: 10.1038/s41592-025-02810-3 }
     - { year: 2025, title: "The EIF4EBP1 gene encoding 4EBP1 is transcriptionally upregulated by MYC and linked to shorter survival in medulloblastoma", journal: "Cell Death Discovery", doi: 10.1038/s41420-025-02601-x }
@@ -30,17 +34,20 @@
     - { year: 2021, title: "BRD4 methylation by the methyltransferase SETD6 regulates selective transcription to control mRNA translation", journal: "Science Advances", doi: 10.1126/sciadv.abf5374 }
     - { year: 2020, title: "4EBP1/2 are active under standard cell culture conditions to regulate the translation of specific mRNAs", journal: "Cell Death & Disease", doi: 10.1038/s41419-020-03182-6 }
     - { year: 2020, title: "How does mTOR sense glucose starvation? AMPK is the usual suspect", journal: "Cell Death Discovery", doi: 10.1038/s41420-020-0260-9 }
+    - { year: 2020, title: "The Amuvatinib derivative N-(2H-1,3-benzodioxol-5-yl)-4-{thieno[3,2-d]pyrimidin-4-yl}piperazine-1-carboxamide inhibits mitochondria and kills tumor cells under glucose starvation", journal: "International Journal of Molecular Sciences", doi: 10.3390/ijms21031041 }
+    - { year: 2019, title: "High-throughput screening identified compounds sensitizing tumor cells to glucose starvation in culture and VEGF inhibitors in vivo", journal: "Cancers", doi: 10.3390/cancers11020156 }
     - { year: 2018, title: "TAp73 contributes to the oxidative stress response by regulating protein synthesis", journal: "PNAS", doi: 10.1073/pnas.1718531115 }
     - { year: 2018, title: "Puromycin labeling does not allow protein synthesis to be measured in energy-starved cells", journal: "Cell Death & Disease", doi: 10.1038/s41419-017-0056-x }
     - { year: 2018, title: "Sustained protein synthesis and reduced eEF2K levels in TAp73−/− mice brain: a possible compensatory mechanism", journal: "Cell Cycle", doi: 10.1080/15384101.2018.1553341 }
     - { year: 2016, title: "Eukaryotic initiation factor 4E-binding protein 1 (4E-BP1): a master regulator of mRNA translation involved in tumorigenesis", journal: "Oncogene", doi: 10.1038/onc.2015.515 }
     - { year: 2015, title: "Stress-mediated translational control in cancer cells", journal: "BBA – Gene Regulatory Mechanisms", doi: 10.1016/j.bbagrm.2014.11.002 }
+    - { year: 2015, title: "Loss of the tumor suppressor Hace1 leads to ROS-dependent glutamine addiction", journal: "Oncogene", doi: 10.1038/onc.2014.316 }
 
 - id: lncrna
   title: Long noncoding RNA (lncRNA)
   summary: Thousands of long RNAs that do not code for proteins, and how they shape cell decisions and cancer.
-  image:
-  image_alt:
+  image: research/lncrna.png
+  image_alt: "Scheme of four ways a lncRNA can activate a neighboring gene: the lncRNA promoter alone acts and the RNA is dispensable; the act of transcription activates, independent of sequence; the lncRNA itself activates, sequence dependent; and the lncRNA acts as a scaffold that brings proteins together."
   body: |
     Sequencing has revealed thousands of human genes that produce long RNAs that do not code for proteins, more than the roughly 21,000 protein-coding genes. Only a few have been studied, yet they appear to take part in nearly every cellular function.
 
@@ -53,25 +60,11 @@
     - { year: 2019, title: "The long noncoding RNA TP73-AS1 promotes tumorigenicity of medulloblastoma cells", journal: "International Journal of Cancer", doi: 10.1002/ijc.32400 }
     - { year: 2017, title: "Long noncoding RNA: noncoding and not coded", journal: "Cell Death Discovery", doi: 10.1038/cddiscovery.2016.104 }
 
-- id: metabolism
-  title: Cancer cell metabolism
-  summary: How tumor cells change their metabolic proteins to cope with metabolic stress.
-  image:
-  image_alt:
-  body: |
-    Tumor cells adapt to metabolic stress by changing the levels of metabolic proteins. A key question is how tumor cells fold the newly synthesized mitochondrial proteins this adaptation requires.
-  papers:
-    - { year: 2024, title: "mTORC1 regulates cell survival under glucose starvation through 4EBP1/2-mediated translational reprogramming of fatty acid metabolism", journal: "Nature Communications", doi: 10.1038/s41467-024-48386-y }
-    - { year: 2020, title: "The Amuvatinib derivative N-(2H-1,3-benzodioxol-5-yl)-4-{thieno[3,2-d]pyrimidin-4-yl}piperazine-1-carboxamide inhibits mitochondria and kills tumor cells under glucose starvation", journal: "International Journal of Molecular Sciences", doi: 10.3390/ijms21031041 }
-    - { year: 2020, title: "How does mTOR sense glucose starvation? AMPK is the usual suspect", journal: "Cell Death Discovery", doi: 10.1038/s41420-020-0260-9 }
-    - { year: 2019, title: "High-throughput screening identified compounds sensitizing tumor cells to glucose starvation in culture and VEGF inhibitors in vivo", journal: "Cancers", doi: 10.3390/cancers11020156 }
-    - { year: 2015, title: "Loss of the tumor suppressor Hace1 leads to ROS-dependent glutamine addiction", journal: "Oncogene", doi: 10.1038/onc.2014.316 }
-
 - id: mito-chaperones
   title: Mitochondrial chaperones
   summary: The folding machinery that lets tumor cells build the mitochondrial proteins they need.
-  image:
-  image_alt:
+  image: research/mito-chaperones.png
+  image_alt: "Scheme of oncogenic signaling inducing the mitochondrial chaperonin HSPD1/HSPE1 and the enzyme MTHFD2. With the chaperonin, MTHFD2 folds inside mitochondria, turns serine-derived 5,10-methylene-THF into 10-formyl-THF and supports purine synthesis and proliferation. Without it, MTHFD2 stays unfolded, aggregates and is degraded by proteases, and purine production falls."
   todo: "TODO: PI to provide text"
   body: |
     Mitochondrial chaperones help newly made proteins fold inside mitochondria. We study how cancer cells rely on this folding machinery as they rewire their metabolism, and whether it can be targeted to stop tumor growth.

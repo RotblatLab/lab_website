@@ -16,6 +16,7 @@ title: Research
   {% for area in site.data.research %}
   <section class="research-area" id="{{ area.id }}" aria-labelledby="{{ area.id }}-title">
     <div class="research-text">
+      {% for alias in area.aliases %}<span id="{{ alias }}"></span>{% endfor %}
       {% if area.todo %}<!-- {{ area.todo }} -->{% endif %}
       <h2 id="{{ area.id }}-title">{{ area.title }}</h2>
       <div class="prose">{{ area.body | markdownify }}</div>
