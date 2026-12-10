@@ -1,6 +1,9 @@
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>© {{ site.time | date: "%Y" }} Rotblat Lab · {{ site.department }}</p>
+    <div class="footer-id">
+      <a class="footer-logo" href="https://www.bgu.ac.il/en/" rel="noopener"><img src="{{ '/assets/img/logos/bgu.svg' | relative_url }}" alt="Ben-Gurion University of the Negev" width="146" height="36" loading="lazy"></a>
+      <p>© {{ site.time | date: "%Y" }} Rotblat Lab · {{ site.department }}</p>
+    </div>
     <ul class="social-links">
       <li><a href="{{ site.social.orcid }}" rel="noopener">{% include icon.html name="orcid" %}<span class="visually-hidden">ORCID</span></a></li>
       <li><a href="{{ site.social.linkedin }}" rel="noopener">{% include icon.html name="linkedin" %}<span class="visually-hidden">LinkedIn</span></a></li>
