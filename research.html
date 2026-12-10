@@ -38,7 +38,7 @@ title: Research
     </div>
     <div class="research-figure">
       {% if area.image and area.image != "" %}
-        <img src="{{ '/assets/img/' | append: area.image | relative_url }}" alt="{{ area.image_alt }}" loading="lazy">
+        <img src="{{ '/assets/img/' | append: area.image | relative_url }}" alt="{{ area.image_alt }}"{% if area.image_width %} style="width: {{ area.image_width }}"{% endif %} loading="lazy">
       {% else %}
         <!-- Image placeholder: add assets/img/research/{{ area.id }}.jpg and set `image: research/{{ area.id }}.jpg` in _data/research.yml -->
         <div class="figure-placeholder figure-{{ area.id }}" aria-hidden="true"></div>

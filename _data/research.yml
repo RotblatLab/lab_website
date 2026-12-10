@@ -6,6 +6,7 @@
 #   body:     paragraphs for the Research page (Markdown; leave a blank line between paragraphs)
 #   image:    optional, e.g. research/translation.jpg (file in assets/img/research/)
 #   image_alt: description of the image, required when image is set
+#   image_width: optional size of the image on the Research page, e.g. 50% (default: full column)
 #   todo:     optional note for the PI; appears only as an HTML comment in the page source
 #   papers:   selected publications listed under the area, newest first. A paper may
 #             appear under more than one area.
@@ -47,6 +48,7 @@
   title: Long noncoding RNA (lncRNA)
   summary: Thousands of long RNAs that do not code for proteins, and how they shape cell decisions and cancer.
   image: research/lncrna.png
+  image_width: 50%
   image_alt: "Scheme of four ways a lncRNA can activate a neighboring gene: the lncRNA promoter alone acts and the RNA is dispensable; the act of transcription activates, independent of sequence; the lncRNA itself activates, sequence dependent; and the lncRNA acts as a scaffold that brings proteins together."
   body: |
     Sequencing has revealed thousands of human genes that produce long RNAs that do not code for proteins, more than the roughly 21,000 protein-coding genes. Only a few have been studied, yet they appear to take part in nearly every cellular function.
