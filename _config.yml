@@ -11,8 +11,8 @@ lang: en
 #   url: "https://rotblatlab.github.io"   baseurl: "/lab_website"
 # When switching to the custom domain (see README), change to:
 #   url: "https://rotblatlab.com"         baseurl: ""
-url: "https://rotblatlab.github.io"
-baseurl: "/lab_website"
+url: "https://rotblatlab.com"
+baseurl: ""
 
 orcid_id: "0000-0003-2985-7115"
 contact_email:

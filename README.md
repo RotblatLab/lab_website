@@ -2,8 +2,7 @@
 
 The website of the Rotblat Lab, Department of Life Sciences, Ben-Gurion University of the Negev.
 
-- **Live now:** https://rotblatlab.github.io/lab_website/
-- **Final address:** https://rotblatlab.com (see [Switching to rotblatlab.com](#switching-to-rotblatlabcom))
+- **Live at:** https://rotblatlab.com (the old address, https://rotblatlab.github.io/lab_website/, redirects here)
 
 The site is built with [Jekyll](https://jekyllrb.com/), which GitHub Pages runs automatically every time you push to `main`. A change is live about a minute after the push. There is no build step for you to run.
 
@@ -119,7 +118,7 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Open http://localhost:4000/lab_website/ (or http://localhost:4000/ after switching to the custom domain). Edits appear when you refresh the page; changes to `_config.yml` need a restart.
+Open http://localhost:4000/. Edits appear when you refresh the page; changes to `_config.yml` need a restart.
 
 ## What is not in this repository
 `materials/` (old photos, the CV) and `instructions/` stay on the lab PC only; `.gitignore` keeps them out of GitHub.
