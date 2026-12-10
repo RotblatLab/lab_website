@@ -25,6 +25,19 @@ social:
   x: https://twitter.com/BarakRotblat
   facebook: https://www.facebook.com/RotblatLab/
   spotify: https://open.spotify.com/show/4zurWhmYuEWdzaFVtNxt4J
+  # Used by jekyll-seo-tag for search engines (structured data "sameAs").
+  name: The Rotblat Lab
+  links:
+    - https://orcid.org/0000-0003-2985-7115
+    - https://www.linkedin.com/in/barak-rotblat/
+    - https://twitter.com/BarakRotblat
+    - https://www.facebook.com/RotblatLab/
+
+# Search engines and link previews (jekyll-seo-tag).
+# share-card.png is the picture shown when a link to the site is shared.
+twitter:
+  username: BarakRotblat
+  card: summary_large_image
 
 nav:
   - { title: Home, url: / }
@@ -41,10 +54,13 @@ timezone: Asia/Jerusalem
 
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 defaults:
   - scope: { path: "", type: posts }
-    values: { layout: post, permalink: "/blog/:year/:month/:day/:title.html" }
+    values: { layout: post, permalink: "/blog/:year/:month/:day/:title.html", image: /assets/img/share-card.png }
+  - scope: { path: "", type: pages }
+    values: { image: /assets/img/share-card.png }
 
 exclude:
   - README.md
