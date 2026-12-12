@@ -64,6 +64,7 @@ defaults:
 
 exclude:
   - README.md
+  - HANDOVER.md
   - Gemfile
   - Gemfile.lock
   - scripts/
