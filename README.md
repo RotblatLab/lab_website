@@ -15,7 +15,8 @@ The site is built with [Jekyll](https://jekyllrb.com/), which GitHub Pages runs 
 | Research text (Research page and the Home cards) | `_data/research.yml` |
 | Blog posts | one file per post in `_posts/` |
 | Outreach items (the podcast, films, essays) | `_data/outreach.yml` |
-| Home page text, funding, "join us" box | `index.html` |
+| Home page text, "join us" box | `index.html` |
+| Funding and affiliations | `_data/funding.yml`, `_data/affiliations.yml` |
 | Contact details | `contact.html` |
 | Menu, social links, site title | `_config.yml` |
 | ORCID iD (if it ever changes) | `_config.yml`, `assets/js/orcid.js` (`ORCID_ID`) and `scripts/refresh_orcid.py` |
@@ -99,14 +100,8 @@ If the Action fails with a permissions error: **Settings ג†’ Actions ג†�
 
 **Settings ג†’ Pages ג†’ Build and deployment:** Source **Deploy from a branch**, branch **main**, folder **/ (root)**. This is already done.
 
-### Switching to rotblatlab.com
-The domain's DNS already points to GitHub Pages. When the site is ready to go public:
-
-1. In `_config.yml` change `url` to `"https://rotblatlab.com"` and `baseurl` to `""`.
-2. Create a file named `CNAME` in the repository root containing one line: `rotblatlab.com`
-3. Commit and push. Then in **Settings ג†’ Pages**, check that the custom domain shows `rotblatlab.com`, wait for the DNS check to pass, and tick **Enforce HTTPS** (it may take up to an hour to become available).
-
-`www.rotblatlab.com` then redirects to `rotblatlab.com` automatically.
+### Custom domain
+The site is served at **rotblatlab.com** (the `CNAME` file in the repository root; `url` and `baseurl` in `_config.yml`). In **Settings → Pages** the custom domain is `rotblatlab.com` and **Enforce HTTPS** is ticked. `www.rotblatlab.com` and the old `rotblatlab.github.io/lab_website/` addresses redirect to it. The DNS records are at Namecheap; see `HANDOVER.md` before changing anything there.
 
 ## Preview on your own computer (optional)
 
