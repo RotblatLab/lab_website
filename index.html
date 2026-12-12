@@ -111,7 +111,12 @@ orcid: true
       <p id="funding-thanks">Our work has been made possible by the generous support of:</p>
       <ul class="funding-list" aria-labelledby="funding-thanks">
         {% for agency in site.data.funding.agencies %}
-        <li>{{ agency | escape }}</li>
+        <li>
+          {%- if agency.url %}<a href="{{ agency.url }}">{% endif -%}
+          {%- if agency.icon %}<img class="funding-icon" src="{{ agency.icon | prepend: '/assets/img/' | relative_url }}" alt="" width="20" height="20" loading="lazy">{% endif -%}
+          <span>{{ agency.name | escape }}</span>
+          {%- if agency.url %}</a>{% endif -%}
+        </li>
         {% endfor %}
       </ul>
       {% endif %}

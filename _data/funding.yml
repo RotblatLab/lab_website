@@ -3,9 +3,12 @@
 # current: the flagship grant, named with its project title. Clear it (current:) to
 #          show only the thank-you list.
 # agencies: every body that has funded lab work, in the order of the first grant
-#           from each, oldest first. Add a new one at the end. Give the full name
-#           with the familiar short form in brackets, so a reader who knows only
-#           one of the two still recognises it.
+#           from each, oldest first. Add a new one at the end.
+#   name: the full name with the familiar short form in brackets, so a reader who
+#         knows only one of the two still recognises it.
+#   url:  the organisation's own website; the name links to it. Leave empty for no link.
+#   icon: optional, a small square image saved in assets/img/funding/, shown before
+#         the name (e.g. funding/isf.png). Leave empty for no icon.
 #
 # Taken from the Research Grants section of the PI's CV. Personal fellowships from
 # before the lab opened are not listed here.
@@ -13,10 +16,21 @@
 current:
 
 agencies:
-  - Israel Science Foundation (ISF)
-  - National Institute for Biotechnology in the Negev (NIBN)
-  - Israeli Ministry of Science and Technology and the German Cancer Research Center (MOST–DKFZ)
-  - The Wolfson Family Charitable Trust
-  - Israel Cancer Research Foundation (ICRF)
-  - Worldwide Cancer Research
-  - Planning and Budgeting Committee of the Council for Higher Education (VATAT)
+  - name: Israel Science Foundation (ISF)
+    url: https://www.isf.org.il/
+    icon:
+  - name: National Institute for Biotechnology in the Negev (NIBN)
+    url: https://bgn.bgu.ac.il/nibn
+    icon:
+  - name: Israeli Ministry of Science and Technology and the German Cancer Research Center (MOST–DKFZ)
+    url: https://www.dkfz.de/en/transfer/cooperations/internationale-kooperationen/israel-cooperation
+    icon:
+  - name: The Wolfson Family Charitable Trust
+    url: https://www.wolfson.org.uk/
+    icon:
+  - name: Worldwide Cancer Research
+    url: https://www.worldwidecancerresearch.org/
+    icon:
+  - name: Planning and Budgeting Committee of the Council for Higher Education (VATAT)
+    url: https://che.org.il/en/
+    icon:

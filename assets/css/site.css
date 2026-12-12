@@ -325,6 +325,8 @@ a:hover { color: var(--accent-dark); }
 .funding p + #funding-thanks { margin-top: 1.25rem; }
 .funding-list { margin: .4rem 0 0; padding: 0; list-style: none; }
 .funding-list li { padding: .3rem 0; border-top: 1px solid var(--line); font-size: .9375rem; color: var(--ink-soft); }
+.funding-list a { display: inline-flex; align-items: flex-start; gap: .5rem; }
+.funding-icon { flex: none; width: 20px; height: 20px; margin-top: .15em; object-fit: contain; border-radius: 3px; }
 .podcast-promo p:last-child { margin-bottom: 0; }
 
 /* ---------- Contact ---------- */
