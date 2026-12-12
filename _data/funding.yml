@@ -18,19 +18,16 @@ current:
 agencies:
   - name: Israel Science Foundation (ISF)
     url: https://www.isf.org.il/
-    icon:
+    icon: funding/isf.png
   - name: National Institute for Biotechnology in the Negev (NIBN)
     url: https://bgn.bgu.ac.il/nibn
-    icon:
+    icon: funding/nibn.png
   - name: Israeli Ministry of Science and Technology and the German Cancer Research Center (MOST–DKFZ)
     url: https://www.dkfz.de/en/transfer/cooperations/internationale-kooperationen/israel-cooperation
-    icon:
-  - name: The Wolfson Family Charitable Trust
-    url: https://www.wolfson.org.uk/
-    icon:
+    icon: funding/most-dkfz.png
   - name: Worldwide Cancer Research
     url: https://www.worldwidecancerresearch.org/
-    icon:
+    icon: funding/worldwide-cancer-research.png
   - name: Planning and Budgeting Committee of the Council for Higher Education (VATAT)
     url: https://che.org.il/en/
-    icon:
+    icon: funding/vatat.png
