@@ -37,6 +37,21 @@
     body: Genome stability in ageing, reproduction and disease, with Björn Schumacher of the University of Cologne.
     url: https://open.spotify.com/episode/2brghkzTNMOGWS7y5RedaX
 
+- kind: Podcast
+  title: The Non-Coding RNA Puzzle
+  meta: Finding Genius Podcast · in English · February 2021
+  body: |
+    What separates us from a mouse? It may be our large load of long non-coding RNA.
+    Barak Rotblat and his team research what was previously thought of as "junk RNA".
+    Technology and careful study indicate these molecules may have significant roles
+    as functional RNAs through regulation.
+
+    The episode covers the difference between protein-coding and non-coding RNA, what
+    roles non-coding RNA may play, and what these findings have to do with cancer
+    research and future therapies.
+  links:
+    - { text: Listen to the episode, url: "https://www.findinggeniuspodcast.com/podcasts/the-non-coding-rna-puzzle-barak-rotblat-discusses-new-class-of-rna-molecules/", lang: en }
+
 - kind: Video
   title: מה זה סרטן?
   lang: he
